@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2e6f2d6e-9612-4a9e-a504-97017775aa2f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Food Delivery System.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/database/DatabaseConnection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/CustomerRegistrationDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/LoginFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/admin/AddRestaurantDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/admin/AddUserDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/admin/AdminDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/customer/CustomerDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/customer/OrderDetailsDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/delivery/DeliveryDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/restaurant/AddMenuItemDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/restaurant/EditMenuItemDialog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/gui/restaurant/RestaurantDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/MenuItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/OrderItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/Restaurant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/MenuItemService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/RestaurantService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/UserService.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="327xtJ44k3EzpqDaHlMwLa23WUj" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Dev.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/suhasnidgundi/Projects/Food Delivery System/src/Main.java",
+    "project.structure.last.edited": "Global Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Food Delivery System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2e6f2d6e-9612-4a9e-a504-97017775aa2f" name="Changes" comment="" />
+      <created>1756785628538</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756785628538</updated>
+      <workItem from="1756785632773" duration="2004000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
